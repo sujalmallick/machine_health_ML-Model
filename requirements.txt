@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+matplotlib
+tensorflow
+scikit-learn
+uv
+scikit-image
